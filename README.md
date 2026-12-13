@@ -2,6 +2,8 @@
 
 Meu portfólio pessoal: uma página estática, responsiva e sem dependências, que reúne os projetos que venho construindo em front-end, machine learning e APIs.
 
+**Online:** https://lucasfim09.github.io/portfolio/
+
 ## Sobre
 
 - **Front-end:** HTML semântico, CSS moderno (Grid, Flexbox, variáveis, `clamp()`) e JavaScript puro.
